@@ -1,0 +1,21 @@
+services:
+  s3-manager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: aws-s3-automation:1.0
+
+    env_file:
+      - config/.env.dev
+
+    environment:
+      APP_ENV: dev
+      AWS_SHARED_CREDENTIALS_FILE: /run/aws/credentials
+      AWS_EC2_METADATA_DISABLED: "true"
+
+    volumes:
+      - ${HOME}/.aws/credentials:/run/aws/credentials:ro
+      - ./uploads:/app/uploads:ro
+      - ./downloads:/app/downloads
+      - ./logs:/app/logs

@@ -1,0 +1,48 @@
+# Python environments
+.venv/
+.venv313/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# AWS credentials
+.aws/
+credentials
+
+# Environment configurations
+.env
+.env.*
+config/
+
+# Git
+.git/
+.gitignore
+
+# Local application data
+uploads/
+downloads/
+logs/
+*.log
+
+# Testing
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Development files
+.vscode/
+.idea/
+.DS_Store
+*_backup.py
+
+# Development dependencies
+requirements-dev.txt
+terraform/
+reports/
+.venv*/
+
+.venv-ci/
